@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.top-header {
+  background: #131921;
+  color: white;
+  padding: 8px 15px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* LOGO */
+.logo {
+  position: relative;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.amazon {
+  color: white;
+}
+
+.dot {
+  font-size: 14px;
+}
+
+.smile {
+  position: absolute;
+  bottom: -6px;
+  left: 5px;
+  width: 60px;
+  height: 20px;
+  border-bottom: 4px solid #f3a847;
+  border-radius: 50%;
+}
+
+/* SEARCH BAR */
+.search-bar {
+  flex: 1;
+  display: flex;
+}
+
+.search-bar select {
+  padding: 8px;
+  border: none;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+}
+
+.search-bar button {
+  background: #febd69;
+  border: none;
+  padding: 10px 15px;
+}
+
+/* HEADER LINKS */
+.header-links {
+  display: flex;
+  gap: 25px;
+  font-size: 13px;
+}
+
+.cart {
+  font-weight: bold;
+}
+
+/* NAV BAR */
+.nav-bar {
+  background: #232f3e;
+  color: white;
+  padding: 8px 15px;
+  display: flex;
+  gap: 18px;
+  font-size: 14px;
+}
+
+/* HERO */
+.hero {
+  height: 420px;
+  background-image: url("https://d1n5l80rwxz6pi.cloudfront.net/indian-grocery-items.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* CARDS */
+.cards {
+  background: #e3e6e6;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 20px;
+  margin-top: -150px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 15px;
+  height: 340px;
+  overflow: hidden;
+}
+
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+/* IMAGE GRID */
+.img-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.img-grid img {
+  width: 100%;
+  height: 100px;
+  object-fit: contain;
+  border: 1px solid #ddd;
+  padding: 6px;
+  background: white;
+}
